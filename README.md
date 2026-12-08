@@ -246,11 +246,11 @@ If you're interested in building something meaningful, we'd love to hear from yo
 
 ### 🌐 Website
 
-**https://averixlabs.com**
+**https://averixlabs.in**
 
 ### 📧 Email
 
-**[averixlabs001@gmail.com](mailto:averixlabs001@gmail.com)**
+**[averixlabs001@gmail.in](mailto:averixlabs001@gmail.in)**
 
 ### 💬 WhatsApp
 
